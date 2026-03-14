@@ -1,0 +1,8 @@
+stable-baselines3==2.3.2
+gymnasium==0.29.1
+tminterface==1.4.1
+numpy==1.26.4
+torch==2.2.2
+tensorboard==2.16.2
+pytest==8.1.1
+pytest-mock==3.14.0
